@@ -1,0 +1,9 @@
+Port Scan Report
+================
+
+Target: google.com
+
+Open Ports Found:
+
+80 - HTTP
+443 - HTTPS
